@@ -1,0 +1,197 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --heading-color: #E8D2B5;
+    --header-text-color: #5c4033;
+    --main-color: #FBF7F0;
+    --text-color: #5c4033;
+    --about-color: #E8D2B5;
+    --footer-color: #65452F;
+    --footer-text: #fff;
+}
+
+header {
+
+    background-color: var(--heading-color);
+    overflow: hidden;
+    padding: 0.625em 0.25em;
+    width: 100%;
+}
+
+
+.navbar {
+
+    float: right;
+}
+
+.navbar li {
+
+    display: inline;
+    margin-top: 1.875em;
+    margin: 0.75em;
+}
+
+
+.navbar a {
+
+    text-decoration: none;
+    color: var(--text-color);
+    margin-top: 1.875em;
+}
+
+.navbar a:hover {
+
+    color: #000000;
+}
+
+.hero-section {
+
+    background-color: var(--main-color);
+    padding: 1.25em 0.25em;
+    width: 100%;
+}
+
+#main-heading {
+
+    text-align: center;
+    margin-top: 0.938em;
+    color: var(--header-text-color);
+    font-size: clamp(3rem, 2.5vw, 3rem);
+    font-family: Georgia;
+}
+
+#sub-text {
+
+    text-align: center;
+    margin-top: 1.4em;
+    color: var(--text-color);
+    font-size: 1.75rem;
+}
+
+#hero-image {
+
+    text-align: center;
+    margin-top: 0.9375em;
+    border-radius: 12px;
+}
+
+#hero-image img {
+
+    border-radius: 8px;
+}
+
+.favourites-section {
+
+    background-color: #F4E8D5;
+    width: 100%;
+    padding: 1.5em 2.5em;
+}
+
+.main-heading2 {
+
+    color: var(--text-color);
+    text-align: center;
+}
+
+.images {
+
+   overflow: hidden;
+   width: 100%;
+   height: auto;
+   padding: 1.25em clamp(0.938em, 3vw, 2.5em);
+}
+
+#cofee-image {
+
+    margin-top: 1.563em;
+    float: left;
+}
+
+#cofee-image img {
+
+    border-radius: 8px;
+}
+
+.text1 {
+
+    margin-left: 4.75em;
+    font-size: 1.7rem;
+}
+
+.pastry-image {
+    
+    float: left;
+    margin-top: 1.663em;
+    margin-left: 17em;
+}
+
+.pastry-image img {
+
+    border-radius: 8px;
+}
+
+.cake-image {
+
+    margin-top: 1.663em;
+    float: right;
+}
+
+.cake-image img {
+
+    border-radius: 8px;
+}
+
+.text2 {
+
+    margin-left: 4.75em;
+    font-size: 1.7rem;
+}
+
+.text3 {
+
+    margin-left: 5.75em;
+    font-size: 1.7rem;
+}
+
+.about-section {
+
+    background-color: var(--about-color);
+    width: 100%;
+    padding: 0.938em;
+}
+
+.About-heading {
+
+    color: var(--text-color);
+    text-align: center;
+    font-size: 2rem;
+    font-family: Georgia;
+}
+
+.introduction {
+
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1.5rem;
+    margin-top: 1.75em;
+}
+
+.footer-section {
+
+    background-color: var(--footer-color);
+    padding: 1.438em;
+    width: 100%;
+}
+
+.footer-text {
+
+    text-align: center;
+    color: var(--footer-text);
+    font-size: 1.2rem;
+}
