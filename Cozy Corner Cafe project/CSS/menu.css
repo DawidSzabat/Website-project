@@ -1,0 +1,284 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --header-color: #E8D2B5;
+    --links-color: #5c4033;
+    --hover-color: #000000;
+    --main-color: #FBF7F0;
+    --text-color: #5c4033;
+    --section-color: #F4E8D5;
+    --table-section-color: #FBF7F0;
+    --border-color: #d6c2aa;
+    --footer-color: #65452f;
+    --footer-text-color: #fff;
+    --link-color: #fff;
+    --h1-size: clamp(2rem, 4vw, 3.5rem);
+    --h2-size: clamp(1.5rem, 3vw, 2.5rem);
+    --h3-size: clamp(1.25rem, 2vw, 1.625rem);
+}
+
+#header-section {
+
+    background-color: var(--header-color);
+    overflow: hidden;
+    padding: 1.25em 0.25em;
+    width: 100%;
+}
+
+.logo {
+
+    float: left;
+}
+
+.navbar {
+
+    float: right;
+    margin-top: 0.5em;
+}
+
+.navbar a {
+
+    text-decoration: none;
+    color: var(--links-color);
+    margin-top: 1.875em;
+    font-size: 1.063rem;
+}
+
+.navbar li {
+
+    display: inline;
+    margin: 0.938em;
+}
+
+.navbar a:hover {
+
+    color: var(--hover-color);
+}
+
+#main-section {
+
+    background-color: var(--main-color);
+    padding: 1.25em 2.5em;
+    width: 100%;
+}
+
+h1 {
+
+    color: var(--text-color);
+    text-align: center;
+    font-size: var(--h1-size);
+    font-family: georgia;
+}
+
+.sub-text {
+
+    text-align: center;
+    color: var(--text-color);
+    margin-top: 0.938em;
+}
+
+.Explore-section-Menu {
+
+    background-color: var(--section-color);
+    width: 100%;
+    padding: 3.5em;
+}
+
+h2 {
+
+    color: var(--text-color);
+    text-align: center;
+    font-family: georgia;
+    font-size: var(--h2-size);
+}
+
+.Explore-images {
+
+    overflow: hidden;
+    width: 100%;
+}
+
+#cofee-image {
+
+    float: left;
+    margin-top: 1.863em;
+}
+
+#cofee-image img {
+
+    border-radius: 12px;
+}
+
+.pastry-image {
+
+    float: left;
+    margin-top: 1.763em;
+    margin-left: 17.8em;
+}
+
+.pastry-image img {
+
+    border-radius: 12px;
+}
+
+.cake-image {
+
+    float: right;
+    margin-top: 1.663em;
+}
+
+.cake-image img {
+
+    border-radius: 12px;
+}
+
+.drinks {
+
+    margin-top: 0.938em;
+    font-size: 1.7rem;
+    margin-left: 4.75em;
+}
+
+.pastries {
+
+    font-size: 1.7rem;
+    margin-top: 0.938em;
+    margin-left: 4.75em;
+}
+
+.cakes {
+
+    margin-top: 0.938em;
+    font-size: 1.7rem;
+    margin-left: 5.65em;
+}
+
+.table-section {
+
+    background-color: var(--table-section-color);
+    padding: 0.938em;
+}
+
+.Price-heading {
+
+    color: var(--text-color);
+    text-align: center;
+    font-family: georgia;
+    font-size: var(--h3-size);
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+
+    padding: 0.5em;
+}
+
+td {
+
+    padding: 0.5em;
+}
+
+.item-heading {
+
+    color: var(--text-color);
+    text-align: left;
+    font-size: 1.5rem;
+}
+
+.Price {
+
+    color: var(--text-color);
+    text-align: right;
+    font-size: 1.5rem;
+}
+
+.item1 {
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price1 {
+
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+}
+
+.item2 {
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price2 {
+
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+}
+
+.item3 {
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price3 {
+
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+}
+
+.item4 {
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price4 {
+
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+}
+
+.item5 {
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price5 {
+    
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+}
+
+.price6 {
+
+    text-align: right;
+}
+
+.footer-section {
+
+    background-color: var(--footer-color);
+    padding: 1.438em;
+    width: 100%;
+}
+
+.footer-text {
+
+    color: var(--footer-text-color);
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.sitemap-link a {
+
+    color: var(--link-color);
+    float: left;
+}

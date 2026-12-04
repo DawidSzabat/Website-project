@@ -1,0 +1,143 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --heading-color: #E8D2B5;
+    --article-color: #FBF7F0;
+    --section-color: #FBF7F0;
+    --text-color: #5c4033;
+    --footer-color: #65452f;
+    --footer-text-color: #fff;
+    --link-color: #fff;
+    --paragraph-size: clamp(1rem, 3vw, 1.5rem);
+    --h3-size: clamp(1.25rem, 2vw, 1.625rem);
+}
+
+#header-section {
+
+    background-color: var(--heading-color);
+    overflow: hidden;
+    padding: 1.25em 0.25em;
+    width: 100%;
+}
+
+#main-cafe-image img {
+
+    margin-right: 0.938em;
+}
+
+.logo {
+
+    float: left;
+}
+
+.navbar {
+
+    float: right;
+    margin-top: 0.5em;
+}
+
+.navbar li {
+
+    display: inline;
+    margin-top: 1.875em;
+    margin: 0.75em;
+}
+
+.navbar a {
+
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.article-information {
+
+    background-color: var(--article-color);
+    padding: 1.25em;
+    overflow: hidden;
+}
+
+#main-cafe-image {
+
+    float: right;
+    margin-bottom: 0.938em;
+}
+
+.Our-story {
+
+    color: var(--text-color);
+    font-family: georgia;
+    font-size: var(--h3-size);
+    margin-top: 0.938em;
+}
+
+.information {
+
+    line-height: 1.5;
+    font-size: var(--paragraph-size);
+    margin-top: 0.938em;
+}
+
+.section-information {
+
+    background-color: var(--section-color);
+    padding: 1.25em;
+}
+
+.Our-mission {
+    
+    color: var(--text-color);
+    font-family: georgia;
+    font-size: var(--h3-size);
+    margin-top: 0.938em;
+}
+
+.information2 {
+
+    line-height: 1.6;
+    font-size: var(--paragraph-size);
+    margin-top: 0.938em;
+}
+
+.list-section {
+
+    background-color: var(--section-color);
+    padding: 1.25em;
+}
+
+.Our-values {
+
+    color: var(--text-color);
+    font-size: var(--h3-size);
+}
+
+li {
+
+    padding: 0.5em;
+    font-size: 1.2rem;
+    margin-left: 1.25em;
+}
+
+.footer-section {
+
+    background-color: var(--footer-color);
+    padding: 1.438em;
+}
+
+.footer-text {
+
+    color: var(--footer-text-color);
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.sitemap-link a {
+
+    color: var(--link-color);
+    float: left;
+}
