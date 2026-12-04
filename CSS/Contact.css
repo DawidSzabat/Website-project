@@ -1,0 +1,140 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    background-color: var(--body-color);
+    line-height: 1.8;
+    min-height: 60vh;
+}
+
+:root {
+
+    --header-color: #E8D2B5;
+    --body-color: #FBF7F0;
+    --background-color: #E8D2B5;
+    --text-color: #5c4033;
+    --button-color: #5c4033;
+    --border-color: #ddd;
+    --btn-text-color: #fff;
+    --hover-color: #A9A9A9;
+    --footer-color: #65452F;
+    --footer-text-color: #fff;
+    --link-color: #fff;
+}
+
+#main-heading {
+
+    background-color: var(--header-color);
+    overflow: hidden;
+    padding: 1.25em 0.25em;
+    width: 100%;
+}
+
+.logo {
+
+    float: left;
+}
+
+.navbar {
+
+    float: right;
+    margin-top: 0.5em;
+}
+
+.navbar li {
+
+    display: inline;
+    margin: 0.938em;
+}
+
+.navbar a {
+
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.form {
+
+    background-color: var(--background-color);
+    box-shadow: 0 0 1.25em rgb(0, 0, 0, 0.2);
+    margin: 2.875em auto;
+    padding: 0.625em 1.15em;
+    width: 30%;
+    border-radius: 12px;
+}
+
+.heading {
+
+    text-align: center;
+    color: var(--text-color);
+    font-size: 1.25rem;
+    font-family: georgia;
+}
+
+.sub-text {
+
+    text-align: center;
+    color: var(--text-color);
+    font-size: 0.938rem;
+}
+
+label {
+
+    width: 100%;
+    color: var(--text-color);
+}
+
+input {
+
+    width: 100%;
+    padding: 0.5em;
+    box-sizing: border-box;
+    border-color: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+#privacy {
+
+    width: auto;
+}
+
+.send-message-btn {
+
+    padding: 0.938em;
+    border: none;
+    color: var(--btn-text-color);
+    cursor: pointer;
+    background-color: var(--button-color);
+    width: 100%;
+    font-size: 0.875rem;
+    border-radius: 10px;
+}
+
+.send-message-btn:hover {
+
+    background-color: var(--hover-color);
+}
+
+.footer-section {
+
+    background-color: var(--footer-color);
+    padding: 1.438em;
+}
+
+.footer-text {
+
+    color: var(--footer-text-color);
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.sitemap-link a {
+
+    color: var(--link-color);
+    float: left;
+}
